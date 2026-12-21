@@ -1,0 +1,1445 @@
+{
+  "seed": 42,
+  "entries": {
+    "gpt-6.2-sol__high__A01__r1__S1": {
+      "group_id": "gpt-6.2-sol__high__A01__r1",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "A01",
+      "bucket": "A",
+      "repeat": 1,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.2-sol__high|short20|A01|r1"
+    },
+    "gpt-6.2-sol__high__A01__r1__S2": {
+      "group_id": "gpt-6.2-sol__high__A01__r1",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "A01",
+      "bucket": "A",
+      "repeat": 1,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.2-sol__high|none|A01|r1"
+    },
+    "gpt-6.2-sol__high__A01__r2__S1": {
+      "group_id": "gpt-6.2-sol__high__A01__r2",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "A01",
+      "bucket": "A",
+      "repeat": 2,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.2-sol__high|short20|A01|r2"
+    },
+    "gpt-6.2-sol__high__A01__r2__S2": {
+      "group_id": "gpt-6.2-sol__high__A01__r2",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "A01",
+      "bucket": "A",
+      "repeat": 2,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.2-sol__high|none|A01|r2"
+    },
+    "gpt-6.2-sol__high__A02__r1__S1": {
+      "group_id": "gpt-6.2-sol__high__A02__r1",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "A02",
+      "bucket": "A",
+      "repeat": 1,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.2-sol__high|short20|A02|r1"
+    },
+    "gpt-6.2-sol__high__A02__r1__S2": {
+      "group_id": "gpt-6.2-sol__high__A02__r1",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "A02",
+      "bucket": "A",
+      "repeat": 1,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.2-sol__high|none|A02|r1"
+    },
+    "gpt-6.2-sol__high__A02__r2__S1": {
+      "group_id": "gpt-6.2-sol__high__A02__r2",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "A02",
+      "bucket": "A",
+      "repeat": 2,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.2-sol__high|short20|A02|r2"
+    },
+    "gpt-6.2-sol__high__A02__r2__S2": {
+      "group_id": "gpt-6.2-sol__high__A02__r2",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "A02",
+      "bucket": "A",
+      "repeat": 2,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.2-sol__high|none|A02|r2"
+    },
+    "gpt-6.2-sol__high__A03__r1__S1": {
+      "group_id": "gpt-6.2-sol__high__A03__r1",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "A03",
+      "bucket": "A",
+      "repeat": 1,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.2-sol__high|short20|A03|r1"
+    },
+    "gpt-6.2-sol__high__A03__r1__S2": {
+      "group_id": "gpt-6.2-sol__high__A03__r1",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "A03",
+      "bucket": "A",
+      "repeat": 1,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.2-sol__high|none|A03|r1"
+    },
+    "gpt-6.2-sol__high__A03__r2__S1": {
+      "group_id": "gpt-6.2-sol__high__A03__r2",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "A03",
+      "bucket": "A",
+      "repeat": 2,
+      "sample_label": "样本 1",
+      "arm": "none",
+      "run_key": "gpt-6.2-sol__high|none|A03|r2"
+    },
+    "gpt-6.2-sol__high__A03__r2__S2": {
+      "group_id": "gpt-6.2-sol__high__A03__r2",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "A03",
+      "bucket": "A",
+      "repeat": 2,
+      "sample_label": "样本 2",
+      "arm": "short20",
+      "run_key": "gpt-6.2-sol__high|short20|A03|r2"
+    },
+    "gpt-6.2-sol__high__A04__r1__S1": {
+      "group_id": "gpt-6.2-sol__high__A04__r1",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "A04",
+      "bucket": "A",
+      "repeat": 1,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.2-sol__high|short20|A04|r1"
+    },
+    "gpt-6.2-sol__high__A04__r1__S2": {
+      "group_id": "gpt-6.2-sol__high__A04__r1",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "A04",
+      "bucket": "A",
+      "repeat": 1,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.2-sol__high|none|A04|r1"
+    },
+    "gpt-6.2-sol__high__A04__r2__S1": {
+      "group_id": "gpt-6.2-sol__high__A04__r2",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "A04",
+      "bucket": "A",
+      "repeat": 2,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.2-sol__high|short20|A04|r2"
+    },
+    "gpt-6.2-sol__high__A04__r2__S2": {
+      "group_id": "gpt-6.2-sol__high__A04__r2",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "A04",
+      "bucket": "A",
+      "repeat": 2,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.2-sol__high|none|A04|r2"
+    },
+    "gpt-6.2-sol__high__A05__r1__S1": {
+      "group_id": "gpt-6.2-sol__high__A05__r1",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "A05",
+      "bucket": "A",
+      "repeat": 1,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.2-sol__high|short20|A05|r1"
+    },
+    "gpt-6.2-sol__high__A05__r1__S2": {
+      "group_id": "gpt-6.2-sol__high__A05__r1",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "A05",
+      "bucket": "A",
+      "repeat": 1,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.2-sol__high|none|A05|r1"
+    },
+    "gpt-6.2-sol__high__A05__r2__S1": {
+      "group_id": "gpt-6.2-sol__high__A05__r2",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "A05",
+      "bucket": "A",
+      "repeat": 2,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.2-sol__high|short20|A05|r2"
+    },
+    "gpt-6.2-sol__high__A05__r2__S2": {
+      "group_id": "gpt-6.2-sol__high__A05__r2",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "A05",
+      "bucket": "A",
+      "repeat": 2,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.2-sol__high|none|A05|r2"
+    },
+    "gpt-6.2-sol__high__A06__r1__S1": {
+      "group_id": "gpt-6.2-sol__high__A06__r1",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "A06",
+      "bucket": "A",
+      "repeat": 1,
+      "sample_label": "样本 1",
+      "arm": "none",
+      "run_key": "gpt-6.2-sol__high|none|A06|r1"
+    },
+    "gpt-6.2-sol__high__A06__r1__S2": {
+      "group_id": "gpt-6.2-sol__high__A06__r1",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "A06",
+      "bucket": "A",
+      "repeat": 1,
+      "sample_label": "样本 2",
+      "arm": "short20",
+      "run_key": "gpt-6.2-sol__high|short20|A06|r1"
+    },
+    "gpt-6.2-sol__high__A06__r2__S1": {
+      "group_id": "gpt-6.2-sol__high__A06__r2",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "A06",
+      "bucket": "A",
+      "repeat": 2,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.2-sol__high|short20|A06|r2"
+    },
+    "gpt-6.2-sol__high__A06__r2__S2": {
+      "group_id": "gpt-6.2-sol__high__A06__r2",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "A06",
+      "bucket": "A",
+      "repeat": 2,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.2-sol__high|none|A06|r2"
+    },
+    "gpt-6.2-sol__high__B01__r1__S1": {
+      "group_id": "gpt-6.2-sol__high__B01__r1",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "B01",
+      "bucket": "B",
+      "repeat": 1,
+      "sample_label": "样本 1",
+      "arm": "none",
+      "run_key": "gpt-6.2-sol__high|none|B01|r1"
+    },
+    "gpt-6.2-sol__high__B01__r1__S2": {
+      "group_id": "gpt-6.2-sol__high__B01__r1",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "B01",
+      "bucket": "B",
+      "repeat": 1,
+      "sample_label": "样本 2",
+      "arm": "short20",
+      "run_key": "gpt-6.2-sol__high|short20|B01|r1"
+    },
+    "gpt-6.2-sol__high__B01__r2__S1": {
+      "group_id": "gpt-6.2-sol__high__B01__r2",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "B01",
+      "bucket": "B",
+      "repeat": 2,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.2-sol__high|short20|B01|r2"
+    },
+    "gpt-6.2-sol__high__B01__r2__S2": {
+      "group_id": "gpt-6.2-sol__high__B01__r2",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "B01",
+      "bucket": "B",
+      "repeat": 2,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.2-sol__high|none|B01|r2"
+    },
+    "gpt-6.2-sol__high__B02__r1__S1": {
+      "group_id": "gpt-6.2-sol__high__B02__r1",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "B02",
+      "bucket": "B",
+      "repeat": 1,
+      "sample_label": "样本 1",
+      "arm": "none",
+      "run_key": "gpt-6.2-sol__high|none|B02|r1"
+    },
+    "gpt-6.2-sol__high__B02__r1__S2": {
+      "group_id": "gpt-6.2-sol__high__B02__r1",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "B02",
+      "bucket": "B",
+      "repeat": 1,
+      "sample_label": "样本 2",
+      "arm": "short20",
+      "run_key": "gpt-6.2-sol__high|short20|B02|r1"
+    },
+    "gpt-6.2-sol__high__B02__r2__S1": {
+      "group_id": "gpt-6.2-sol__high__B02__r2",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "B02",
+      "bucket": "B",
+      "repeat": 2,
+      "sample_label": "样本 1",
+      "arm": "none",
+      "run_key": "gpt-6.2-sol__high|none|B02|r2"
+    },
+    "gpt-6.2-sol__high__B02__r2__S2": {
+      "group_id": "gpt-6.2-sol__high__B02__r2",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "B02",
+      "bucket": "B",
+      "repeat": 2,
+      "sample_label": "样本 2",
+      "arm": "short20",
+      "run_key": "gpt-6.2-sol__high|short20|B02|r2"
+    },
+    "gpt-6.2-sol__high__B03__r1__S1": {
+      "group_id": "gpt-6.2-sol__high__B03__r1",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "B03",
+      "bucket": "B",
+      "repeat": 1,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.2-sol__high|short20|B03|r1"
+    },
+    "gpt-6.2-sol__high__B03__r1__S2": {
+      "group_id": "gpt-6.2-sol__high__B03__r1",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "B03",
+      "bucket": "B",
+      "repeat": 1,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.2-sol__high|none|B03|r1"
+    },
+    "gpt-6.2-sol__high__B03__r2__S1": {
+      "group_id": "gpt-6.2-sol__high__B03__r2",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "B03",
+      "bucket": "B",
+      "repeat": 2,
+      "sample_label": "样本 1",
+      "arm": "none",
+      "run_key": "gpt-6.2-sol__high|none|B03|r2"
+    },
+    "gpt-6.2-sol__high__B03__r2__S2": {
+      "group_id": "gpt-6.2-sol__high__B03__r2",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "B03",
+      "bucket": "B",
+      "repeat": 2,
+      "sample_label": "样本 2",
+      "arm": "short20",
+      "run_key": "gpt-6.2-sol__high|short20|B03|r2"
+    },
+    "gpt-6.2-sol__high__B04__r1__S1": {
+      "group_id": "gpt-6.2-sol__high__B04__r1",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "B04",
+      "bucket": "B",
+      "repeat": 1,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.2-sol__high|short20|B04|r1"
+    },
+    "gpt-6.2-sol__high__B04__r1__S2": {
+      "group_id": "gpt-6.2-sol__high__B04__r1",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "B04",
+      "bucket": "B",
+      "repeat": 1,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.2-sol__high|none|B04|r1"
+    },
+    "gpt-6.2-sol__high__B04__r2__S1": {
+      "group_id": "gpt-6.2-sol__high__B04__r2",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "B04",
+      "bucket": "B",
+      "repeat": 2,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.2-sol__high|short20|B04|r2"
+    },
+    "gpt-6.2-sol__high__B04__r2__S2": {
+      "group_id": "gpt-6.2-sol__high__B04__r2",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "B04",
+      "bucket": "B",
+      "repeat": 2,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.2-sol__high|none|B04|r2"
+    },
+    "gpt-6.2-sol__high__C01__r1__S1": {
+      "group_id": "gpt-6.2-sol__high__C01__r1",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "C01",
+      "bucket": "C",
+      "repeat": 1,
+      "sample_label": "样本 1",
+      "arm": "none",
+      "run_key": "gpt-6.2-sol__high|none|C01|r1"
+    },
+    "gpt-6.2-sol__high__C01__r1__S2": {
+      "group_id": "gpt-6.2-sol__high__C01__r1",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "C01",
+      "bucket": "C",
+      "repeat": 1,
+      "sample_label": "样本 2",
+      "arm": "short20",
+      "run_key": "gpt-6.2-sol__high|short20|C01|r1"
+    },
+    "gpt-6.2-sol__high__C01__r2__S1": {
+      "group_id": "gpt-6.2-sol__high__C01__r2",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "C01",
+      "bucket": "C",
+      "repeat": 2,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.2-sol__high|short20|C01|r2"
+    },
+    "gpt-6.2-sol__high__C01__r2__S2": {
+      "group_id": "gpt-6.2-sol__high__C01__r2",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "C01",
+      "bucket": "C",
+      "repeat": 2,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.2-sol__high|none|C01|r2"
+    },
+    "gpt-6.2-sol__high__C02__r1__S1": {
+      "group_id": "gpt-6.2-sol__high__C02__r1",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "C02",
+      "bucket": "C",
+      "repeat": 1,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.2-sol__high|short20|C02|r1"
+    },
+    "gpt-6.2-sol__high__C02__r1__S2": {
+      "group_id": "gpt-6.2-sol__high__C02__r1",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "C02",
+      "bucket": "C",
+      "repeat": 1,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.2-sol__high|none|C02|r1"
+    },
+    "gpt-6.2-sol__high__C02__r2__S1": {
+      "group_id": "gpt-6.2-sol__high__C02__r2",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "C02",
+      "bucket": "C",
+      "repeat": 2,
+      "sample_label": "样本 1",
+      "arm": "none",
+      "run_key": "gpt-6.2-sol__high|none|C02|r2"
+    },
+    "gpt-6.2-sol__high__C02__r2__S2": {
+      "group_id": "gpt-6.2-sol__high__C02__r2",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "C02",
+      "bucket": "C",
+      "repeat": 2,
+      "sample_label": "样本 2",
+      "arm": "short20",
+      "run_key": "gpt-6.2-sol__high|short20|C02|r2"
+    },
+    "gpt-6.2-sol__high__C03__r1__S1": {
+      "group_id": "gpt-6.2-sol__high__C03__r1",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "C03",
+      "bucket": "C",
+      "repeat": 1,
+      "sample_label": "样本 1",
+      "arm": "none",
+      "run_key": "gpt-6.2-sol__high|none|C03|r1"
+    },
+    "gpt-6.2-sol__high__C03__r1__S2": {
+      "group_id": "gpt-6.2-sol__high__C03__r1",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "C03",
+      "bucket": "C",
+      "repeat": 1,
+      "sample_label": "样本 2",
+      "arm": "short20",
+      "run_key": "gpt-6.2-sol__high|short20|C03|r1"
+    },
+    "gpt-6.2-sol__high__C03__r2__S1": {
+      "group_id": "gpt-6.2-sol__high__C03__r2",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "C03",
+      "bucket": "C",
+      "repeat": 2,
+      "sample_label": "样本 1",
+      "arm": "none",
+      "run_key": "gpt-6.2-sol__high|none|C03|r2"
+    },
+    "gpt-6.2-sol__high__C03__r2__S2": {
+      "group_id": "gpt-6.2-sol__high__C03__r2",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "C03",
+      "bucket": "C",
+      "repeat": 2,
+      "sample_label": "样本 2",
+      "arm": "short20",
+      "run_key": "gpt-6.2-sol__high|short20|C03|r2"
+    },
+    "gpt-6.2-sol__high__C04__r1__S1": {
+      "group_id": "gpt-6.2-sol__high__C04__r1",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "C04",
+      "bucket": "C",
+      "repeat": 1,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.2-sol__high|short20|C04|r1"
+    },
+    "gpt-6.2-sol__high__C04__r1__S2": {
+      "group_id": "gpt-6.2-sol__high__C04__r1",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "C04",
+      "bucket": "C",
+      "repeat": 1,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.2-sol__high|none|C04|r1"
+    },
+    "gpt-6.2-sol__high__C04__r2__S1": {
+      "group_id": "gpt-6.2-sol__high__C04__r2",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "C04",
+      "bucket": "C",
+      "repeat": 2,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.2-sol__high|short20|C04|r2"
+    },
+    "gpt-6.2-sol__high__C04__r2__S2": {
+      "group_id": "gpt-6.2-sol__high__C04__r2",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "C04",
+      "bucket": "C",
+      "repeat": 2,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.2-sol__high|none|C04|r2"
+    },
+    "gpt-6.2-sol__high__C05__r1__S1": {
+      "group_id": "gpt-6.2-sol__high__C05__r1",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "C05",
+      "bucket": "C",
+      "repeat": 1,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.2-sol__high|short20|C05|r1"
+    },
+    "gpt-6.2-sol__high__C05__r1__S2": {
+      "group_id": "gpt-6.2-sol__high__C05__r1",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "C05",
+      "bucket": "C",
+      "repeat": 1,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.2-sol__high|none|C05|r1"
+    },
+    "gpt-6.2-sol__high__C05__r2__S1": {
+      "group_id": "gpt-6.2-sol__high__C05__r2",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "C05",
+      "bucket": "C",
+      "repeat": 2,
+      "sample_label": "样本 1",
+      "arm": "none",
+      "run_key": "gpt-6.2-sol__high|none|C05|r2"
+    },
+    "gpt-6.2-sol__high__C05__r2__S2": {
+      "group_id": "gpt-6.2-sol__high__C05__r2",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "C05",
+      "bucket": "C",
+      "repeat": 2,
+      "sample_label": "样本 2",
+      "arm": "short20",
+      "run_key": "gpt-6.2-sol__high|short20|C05|r2"
+    },
+    "gpt-6.2-sol__high__D01__r1__S1": {
+      "group_id": "gpt-6.2-sol__high__D01__r1",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "D01",
+      "bucket": "D",
+      "repeat": 1,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.2-sol__high|short20|D01|r1"
+    },
+    "gpt-6.2-sol__high__D01__r1__S2": {
+      "group_id": "gpt-6.2-sol__high__D01__r1",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "D01",
+      "bucket": "D",
+      "repeat": 1,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.2-sol__high|none|D01|r1"
+    },
+    "gpt-6.2-sol__high__D01__r2__S1": {
+      "group_id": "gpt-6.2-sol__high__D01__r2",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "D01",
+      "bucket": "D",
+      "repeat": 2,
+      "sample_label": "样本 1",
+      "arm": "none",
+      "run_key": "gpt-6.2-sol__high|none|D01|r2"
+    },
+    "gpt-6.2-sol__high__D01__r2__S2": {
+      "group_id": "gpt-6.2-sol__high__D01__r2",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "D01",
+      "bucket": "D",
+      "repeat": 2,
+      "sample_label": "样本 2",
+      "arm": "short20",
+      "run_key": "gpt-6.2-sol__high|short20|D01|r2"
+    },
+    "gpt-6.2-sol__high__D02__r1__S1": {
+      "group_id": "gpt-6.2-sol__high__D02__r1",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "D02",
+      "bucket": "D",
+      "repeat": 1,
+      "sample_label": "样本 1",
+      "arm": "none",
+      "run_key": "gpt-6.2-sol__high|none|D02|r1"
+    },
+    "gpt-6.2-sol__high__D02__r1__S2": {
+      "group_id": "gpt-6.2-sol__high__D02__r1",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "D02",
+      "bucket": "D",
+      "repeat": 1,
+      "sample_label": "样本 2",
+      "arm": "short20",
+      "run_key": "gpt-6.2-sol__high|short20|D02|r1"
+    },
+    "gpt-6.2-sol__high__D02__r2__S1": {
+      "group_id": "gpt-6.2-sol__high__D02__r2",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "D02",
+      "bucket": "D",
+      "repeat": 2,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.2-sol__high|short20|D02|r2"
+    },
+    "gpt-6.2-sol__high__D02__r2__S2": {
+      "group_id": "gpt-6.2-sol__high__D02__r2",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "D02",
+      "bucket": "D",
+      "repeat": 2,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.2-sol__high|none|D02|r2"
+    },
+    "gpt-6.2-sol__high__D03__r1__S1": {
+      "group_id": "gpt-6.2-sol__high__D03__r1",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "D03",
+      "bucket": "D",
+      "repeat": 1,
+      "sample_label": "样本 1",
+      "arm": "none",
+      "run_key": "gpt-6.2-sol__high|none|D03|r1"
+    },
+    "gpt-6.2-sol__high__D03__r1__S2": {
+      "group_id": "gpt-6.2-sol__high__D03__r1",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "D03",
+      "bucket": "D",
+      "repeat": 1,
+      "sample_label": "样本 2",
+      "arm": "short20",
+      "run_key": "gpt-6.2-sol__high|short20|D03|r1"
+    },
+    "gpt-6.2-sol__high__D03__r2__S1": {
+      "group_id": "gpt-6.2-sol__high__D03__r2",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "D03",
+      "bucket": "D",
+      "repeat": 2,
+      "sample_label": "样本 1",
+      "arm": "none",
+      "run_key": "gpt-6.2-sol__high|none|D03|r2"
+    },
+    "gpt-6.2-sol__high__D03__r2__S2": {
+      "group_id": "gpt-6.2-sol__high__D03__r2",
+      "model_label": "gpt-6.2-sol__high",
+      "case_id": "D03",
+      "bucket": "D",
+      "repeat": 2,
+      "sample_label": "样本 2",
+      "arm": "short20",
+      "run_key": "gpt-6.2-sol__high|short20|D03|r2"
+    },
+    "gpt-6.3-astra__max__A01__r1__S1": {
+      "group_id": "gpt-6.3-astra__max__A01__r1",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "A01",
+      "bucket": "A",
+      "repeat": 1,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.3-astra__max|short20|A01|r1"
+    },
+    "gpt-6.3-astra__max__A01__r1__S2": {
+      "group_id": "gpt-6.3-astra__max__A01__r1",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "A01",
+      "bucket": "A",
+      "repeat": 1,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.3-astra__max|none|A01|r1"
+    },
+    "gpt-6.3-astra__max__A01__r2__S1": {
+      "group_id": "gpt-6.3-astra__max__A01__r2",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "A01",
+      "bucket": "A",
+      "repeat": 2,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.3-astra__max|short20|A01|r2"
+    },
+    "gpt-6.3-astra__max__A01__r2__S2": {
+      "group_id": "gpt-6.3-astra__max__A01__r2",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "A01",
+      "bucket": "A",
+      "repeat": 2,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.3-astra__max|none|A01|r2"
+    },
+    "gpt-6.3-astra__max__A02__r1__S1": {
+      "group_id": "gpt-6.3-astra__max__A02__r1",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "A02",
+      "bucket": "A",
+      "repeat": 1,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.3-astra__max|short20|A02|r1"
+    },
+    "gpt-6.3-astra__max__A02__r1__S2": {
+      "group_id": "gpt-6.3-astra__max__A02__r1",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "A02",
+      "bucket": "A",
+      "repeat": 1,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.3-astra__max|none|A02|r1"
+    },
+    "gpt-6.3-astra__max__A02__r2__S1": {
+      "group_id": "gpt-6.3-astra__max__A02__r2",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "A02",
+      "bucket": "A",
+      "repeat": 2,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.3-astra__max|short20|A02|r2"
+    },
+    "gpt-6.3-astra__max__A02__r2__S2": {
+      "group_id": "gpt-6.3-astra__max__A02__r2",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "A02",
+      "bucket": "A",
+      "repeat": 2,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.3-astra__max|none|A02|r2"
+    },
+    "gpt-6.3-astra__max__A03__r1__S1": {
+      "group_id": "gpt-6.3-astra__max__A03__r1",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "A03",
+      "bucket": "A",
+      "repeat": 1,
+      "sample_label": "样本 1",
+      "arm": "none",
+      "run_key": "gpt-6.3-astra__max|none|A03|r1"
+    },
+    "gpt-6.3-astra__max__A03__r1__S2": {
+      "group_id": "gpt-6.3-astra__max__A03__r1",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "A03",
+      "bucket": "A",
+      "repeat": 1,
+      "sample_label": "样本 2",
+      "arm": "short20",
+      "run_key": "gpt-6.3-astra__max|short20|A03|r1"
+    },
+    "gpt-6.3-astra__max__A03__r2__S1": {
+      "group_id": "gpt-6.3-astra__max__A03__r2",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "A03",
+      "bucket": "A",
+      "repeat": 2,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.3-astra__max|short20|A03|r2"
+    },
+    "gpt-6.3-astra__max__A03__r2__S2": {
+      "group_id": "gpt-6.3-astra__max__A03__r2",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "A03",
+      "bucket": "A",
+      "repeat": 2,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.3-astra__max|none|A03|r2"
+    },
+    "gpt-6.3-astra__max__A04__r1__S1": {
+      "group_id": "gpt-6.3-astra__max__A04__r1",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "A04",
+      "bucket": "A",
+      "repeat": 1,
+      "sample_label": "样本 1",
+      "arm": "none",
+      "run_key": "gpt-6.3-astra__max|none|A04|r1"
+    },
+    "gpt-6.3-astra__max__A04__r1__S2": {
+      "group_id": "gpt-6.3-astra__max__A04__r1",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "A04",
+      "bucket": "A",
+      "repeat": 1,
+      "sample_label": "样本 2",
+      "arm": "short20",
+      "run_key": "gpt-6.3-astra__max|short20|A04|r1"
+    },
+    "gpt-6.3-astra__max__A04__r2__S1": {
+      "group_id": "gpt-6.3-astra__max__A04__r2",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "A04",
+      "bucket": "A",
+      "repeat": 2,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.3-astra__max|short20|A04|r2"
+    },
+    "gpt-6.3-astra__max__A04__r2__S2": {
+      "group_id": "gpt-6.3-astra__max__A04__r2",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "A04",
+      "bucket": "A",
+      "repeat": 2,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.3-astra__max|none|A04|r2"
+    },
+    "gpt-6.3-astra__max__A05__r1__S1": {
+      "group_id": "gpt-6.3-astra__max__A05__r1",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "A05",
+      "bucket": "A",
+      "repeat": 1,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.3-astra__max|short20|A05|r1"
+    },
+    "gpt-6.3-astra__max__A05__r1__S2": {
+      "group_id": "gpt-6.3-astra__max__A05__r1",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "A05",
+      "bucket": "A",
+      "repeat": 1,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.3-astra__max|none|A05|r1"
+    },
+    "gpt-6.3-astra__max__A05__r2__S1": {
+      "group_id": "gpt-6.3-astra__max__A05__r2",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "A05",
+      "bucket": "A",
+      "repeat": 2,
+      "sample_label": "样本 1",
+      "arm": "none",
+      "run_key": "gpt-6.3-astra__max|none|A05|r2"
+    },
+    "gpt-6.3-astra__max__A05__r2__S2": {
+      "group_id": "gpt-6.3-astra__max__A05__r2",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "A05",
+      "bucket": "A",
+      "repeat": 2,
+      "sample_label": "样本 2",
+      "arm": "short20",
+      "run_key": "gpt-6.3-astra__max|short20|A05|r2"
+    },
+    "gpt-6.3-astra__max__A06__r1__S1": {
+      "group_id": "gpt-6.3-astra__max__A06__r1",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "A06",
+      "bucket": "A",
+      "repeat": 1,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.3-astra__max|short20|A06|r1"
+    },
+    "gpt-6.3-astra__max__A06__r1__S2": {
+      "group_id": "gpt-6.3-astra__max__A06__r1",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "A06",
+      "bucket": "A",
+      "repeat": 1,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.3-astra__max|none|A06|r1"
+    },
+    "gpt-6.3-astra__max__A06__r2__S1": {
+      "group_id": "gpt-6.3-astra__max__A06__r2",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "A06",
+      "bucket": "A",
+      "repeat": 2,
+      "sample_label": "样本 1",
+      "arm": "none",
+      "run_key": "gpt-6.3-astra__max|none|A06|r2"
+    },
+    "gpt-6.3-astra__max__A06__r2__S2": {
+      "group_id": "gpt-6.3-astra__max__A06__r2",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "A06",
+      "bucket": "A",
+      "repeat": 2,
+      "sample_label": "样本 2",
+      "arm": "short20",
+      "run_key": "gpt-6.3-astra__max|short20|A06|r2"
+    },
+    "gpt-6.3-astra__max__B01__r1__S1": {
+      "group_id": "gpt-6.3-astra__max__B01__r1",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "B01",
+      "bucket": "B",
+      "repeat": 1,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.3-astra__max|short20|B01|r1"
+    },
+    "gpt-6.3-astra__max__B01__r1__S2": {
+      "group_id": "gpt-6.3-astra__max__B01__r1",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "B01",
+      "bucket": "B",
+      "repeat": 1,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.3-astra__max|none|B01|r1"
+    },
+    "gpt-6.3-astra__max__B01__r2__S1": {
+      "group_id": "gpt-6.3-astra__max__B01__r2",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "B01",
+      "bucket": "B",
+      "repeat": 2,
+      "sample_label": "样本 1",
+      "arm": "none",
+      "run_key": "gpt-6.3-astra__max|none|B01|r2"
+    },
+    "gpt-6.3-astra__max__B01__r2__S2": {
+      "group_id": "gpt-6.3-astra__max__B01__r2",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "B01",
+      "bucket": "B",
+      "repeat": 2,
+      "sample_label": "样本 2",
+      "arm": "short20",
+      "run_key": "gpt-6.3-astra__max|short20|B01|r2"
+    },
+    "gpt-6.3-astra__max__B02__r1__S1": {
+      "group_id": "gpt-6.3-astra__max__B02__r1",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "B02",
+      "bucket": "B",
+      "repeat": 1,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.3-astra__max|short20|B02|r1"
+    },
+    "gpt-6.3-astra__max__B02__r1__S2": {
+      "group_id": "gpt-6.3-astra__max__B02__r1",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "B02",
+      "bucket": "B",
+      "repeat": 1,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.3-astra__max|none|B02|r1"
+    },
+    "gpt-6.3-astra__max__B02__r2__S1": {
+      "group_id": "gpt-6.3-astra__max__B02__r2",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "B02",
+      "bucket": "B",
+      "repeat": 2,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.3-astra__max|short20|B02|r2"
+    },
+    "gpt-6.3-astra__max__B02__r2__S2": {
+      "group_id": "gpt-6.3-astra__max__B02__r2",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "B02",
+      "bucket": "B",
+      "repeat": 2,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.3-astra__max|none|B02|r2"
+    },
+    "gpt-6.3-astra__max__B03__r1__S1": {
+      "group_id": "gpt-6.3-astra__max__B03__r1",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "B03",
+      "bucket": "B",
+      "repeat": 1,
+      "sample_label": "样本 1",
+      "arm": "none",
+      "run_key": "gpt-6.3-astra__max|none|B03|r1"
+    },
+    "gpt-6.3-astra__max__B03__r1__S2": {
+      "group_id": "gpt-6.3-astra__max__B03__r1",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "B03",
+      "bucket": "B",
+      "repeat": 1,
+      "sample_label": "样本 2",
+      "arm": "short20",
+      "run_key": "gpt-6.3-astra__max|short20|B03|r1"
+    },
+    "gpt-6.3-astra__max__B03__r2__S1": {
+      "group_id": "gpt-6.3-astra__max__B03__r2",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "B03",
+      "bucket": "B",
+      "repeat": 2,
+      "sample_label": "样本 1",
+      "arm": "none",
+      "run_key": "gpt-6.3-astra__max|none|B03|r2"
+    },
+    "gpt-6.3-astra__max__B03__r2__S2": {
+      "group_id": "gpt-6.3-astra__max__B03__r2",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "B03",
+      "bucket": "B",
+      "repeat": 2,
+      "sample_label": "样本 2",
+      "arm": "short20",
+      "run_key": "gpt-6.3-astra__max|short20|B03|r2"
+    },
+    "gpt-6.3-astra__max__B04__r1__S1": {
+      "group_id": "gpt-6.3-astra__max__B04__r1",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "B04",
+      "bucket": "B",
+      "repeat": 1,
+      "sample_label": "样本 1",
+      "arm": "none",
+      "run_key": "gpt-6.3-astra__max|none|B04|r1"
+    },
+    "gpt-6.3-astra__max__B04__r1__S2": {
+      "group_id": "gpt-6.3-astra__max__B04__r1",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "B04",
+      "bucket": "B",
+      "repeat": 1,
+      "sample_label": "样本 2",
+      "arm": "short20",
+      "run_key": "gpt-6.3-astra__max|short20|B04|r1"
+    },
+    "gpt-6.3-astra__max__B04__r2__S1": {
+      "group_id": "gpt-6.3-astra__max__B04__r2",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "B04",
+      "bucket": "B",
+      "repeat": 2,
+      "sample_label": "样本 1",
+      "arm": "none",
+      "run_key": "gpt-6.3-astra__max|none|B04|r2"
+    },
+    "gpt-6.3-astra__max__B04__r2__S2": {
+      "group_id": "gpt-6.3-astra__max__B04__r2",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "B04",
+      "bucket": "B",
+      "repeat": 2,
+      "sample_label": "样本 2",
+      "arm": "short20",
+      "run_key": "gpt-6.3-astra__max|short20|B04|r2"
+    },
+    "gpt-6.3-astra__max__C01__r1__S1": {
+      "group_id": "gpt-6.3-astra__max__C01__r1",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "C01",
+      "bucket": "C",
+      "repeat": 1,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.3-astra__max|short20|C01|r1"
+    },
+    "gpt-6.3-astra__max__C01__r1__S2": {
+      "group_id": "gpt-6.3-astra__max__C01__r1",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "C01",
+      "bucket": "C",
+      "repeat": 1,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.3-astra__max|none|C01|r1"
+    },
+    "gpt-6.3-astra__max__C01__r2__S1": {
+      "group_id": "gpt-6.3-astra__max__C01__r2",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "C01",
+      "bucket": "C",
+      "repeat": 2,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.3-astra__max|short20|C01|r2"
+    },
+    "gpt-6.3-astra__max__C01__r2__S2": {
+      "group_id": "gpt-6.3-astra__max__C01__r2",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "C01",
+      "bucket": "C",
+      "repeat": 2,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.3-astra__max|none|C01|r2"
+    },
+    "gpt-6.3-astra__max__C02__r1__S1": {
+      "group_id": "gpt-6.3-astra__max__C02__r1",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "C02",
+      "bucket": "C",
+      "repeat": 1,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.3-astra__max|short20|C02|r1"
+    },
+    "gpt-6.3-astra__max__C02__r1__S2": {
+      "group_id": "gpt-6.3-astra__max__C02__r1",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "C02",
+      "bucket": "C",
+      "repeat": 1,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.3-astra__max|none|C02|r1"
+    },
+    "gpt-6.3-astra__max__C02__r2__S1": {
+      "group_id": "gpt-6.3-astra__max__C02__r2",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "C02",
+      "bucket": "C",
+      "repeat": 2,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.3-astra__max|short20|C02|r2"
+    },
+    "gpt-6.3-astra__max__C02__r2__S2": {
+      "group_id": "gpt-6.3-astra__max__C02__r2",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "C02",
+      "bucket": "C",
+      "repeat": 2,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.3-astra__max|none|C02|r2"
+    },
+    "gpt-6.3-astra__max__C03__r1__S1": {
+      "group_id": "gpt-6.3-astra__max__C03__r1",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "C03",
+      "bucket": "C",
+      "repeat": 1,
+      "sample_label": "样本 1",
+      "arm": "none",
+      "run_key": "gpt-6.3-astra__max|none|C03|r1"
+    },
+    "gpt-6.3-astra__max__C03__r1__S2": {
+      "group_id": "gpt-6.3-astra__max__C03__r1",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "C03",
+      "bucket": "C",
+      "repeat": 1,
+      "sample_label": "样本 2",
+      "arm": "short20",
+      "run_key": "gpt-6.3-astra__max|short20|C03|r1"
+    },
+    "gpt-6.3-astra__max__C03__r2__S1": {
+      "group_id": "gpt-6.3-astra__max__C03__r2",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "C03",
+      "bucket": "C",
+      "repeat": 2,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.3-astra__max|short20|C03|r2"
+    },
+    "gpt-6.3-astra__max__C03__r2__S2": {
+      "group_id": "gpt-6.3-astra__max__C03__r2",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "C03",
+      "bucket": "C",
+      "repeat": 2,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.3-astra__max|none|C03|r2"
+    },
+    "gpt-6.3-astra__max__C04__r1__S1": {
+      "group_id": "gpt-6.3-astra__max__C04__r1",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "C04",
+      "bucket": "C",
+      "repeat": 1,
+      "sample_label": "样本 1",
+      "arm": "none",
+      "run_key": "gpt-6.3-astra__max|none|C04|r1"
+    },
+    "gpt-6.3-astra__max__C04__r1__S2": {
+      "group_id": "gpt-6.3-astra__max__C04__r1",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "C04",
+      "bucket": "C",
+      "repeat": 1,
+      "sample_label": "样本 2",
+      "arm": "short20",
+      "run_key": "gpt-6.3-astra__max|short20|C04|r1"
+    },
+    "gpt-6.3-astra__max__C04__r2__S1": {
+      "group_id": "gpt-6.3-astra__max__C04__r2",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "C04",
+      "bucket": "C",
+      "repeat": 2,
+      "sample_label": "样本 1",
+      "arm": "none",
+      "run_key": "gpt-6.3-astra__max|none|C04|r2"
+    },
+    "gpt-6.3-astra__max__C04__r2__S2": {
+      "group_id": "gpt-6.3-astra__max__C04__r2",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "C04",
+      "bucket": "C",
+      "repeat": 2,
+      "sample_label": "样本 2",
+      "arm": "short20",
+      "run_key": "gpt-6.3-astra__max|short20|C04|r2"
+    },
+    "gpt-6.3-astra__max__C05__r1__S1": {
+      "group_id": "gpt-6.3-astra__max__C05__r1",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "C05",
+      "bucket": "C",
+      "repeat": 1,
+      "sample_label": "样本 1",
+      "arm": "none",
+      "run_key": "gpt-6.3-astra__max|none|C05|r1"
+    },
+    "gpt-6.3-astra__max__C05__r1__S2": {
+      "group_id": "gpt-6.3-astra__max__C05__r1",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "C05",
+      "bucket": "C",
+      "repeat": 1,
+      "sample_label": "样本 2",
+      "arm": "short20",
+      "run_key": "gpt-6.3-astra__max|short20|C05|r1"
+    },
+    "gpt-6.3-astra__max__C05__r2__S1": {
+      "group_id": "gpt-6.3-astra__max__C05__r2",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "C05",
+      "bucket": "C",
+      "repeat": 2,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.3-astra__max|short20|C05|r2"
+    },
+    "gpt-6.3-astra__max__C05__r2__S2": {
+      "group_id": "gpt-6.3-astra__max__C05__r2",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "C05",
+      "bucket": "C",
+      "repeat": 2,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.3-astra__max|none|C05|r2"
+    },
+    "gpt-6.3-astra__max__D01__r1__S1": {
+      "group_id": "gpt-6.3-astra__max__D01__r1",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "D01",
+      "bucket": "D",
+      "repeat": 1,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.3-astra__max|short20|D01|r1"
+    },
+    "gpt-6.3-astra__max__D01__r1__S2": {
+      "group_id": "gpt-6.3-astra__max__D01__r1",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "D01",
+      "bucket": "D",
+      "repeat": 1,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.3-astra__max|none|D01|r1"
+    },
+    "gpt-6.3-astra__max__D01__r2__S1": {
+      "group_id": "gpt-6.3-astra__max__D01__r2",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "D01",
+      "bucket": "D",
+      "repeat": 2,
+      "sample_label": "样本 1",
+      "arm": "none",
+      "run_key": "gpt-6.3-astra__max|none|D01|r2"
+    },
+    "gpt-6.3-astra__max__D01__r2__S2": {
+      "group_id": "gpt-6.3-astra__max__D01__r2",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "D01",
+      "bucket": "D",
+      "repeat": 2,
+      "sample_label": "样本 2",
+      "arm": "short20",
+      "run_key": "gpt-6.3-astra__max|short20|D01|r2"
+    },
+    "gpt-6.3-astra__max__D02__r1__S1": {
+      "group_id": "gpt-6.3-astra__max__D02__r1",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "D02",
+      "bucket": "D",
+      "repeat": 1,
+      "sample_label": "样本 1",
+      "arm": "none",
+      "run_key": "gpt-6.3-astra__max|none|D02|r1"
+    },
+    "gpt-6.3-astra__max__D02__r1__S2": {
+      "group_id": "gpt-6.3-astra__max__D02__r1",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "D02",
+      "bucket": "D",
+      "repeat": 1,
+      "sample_label": "样本 2",
+      "arm": "short20",
+      "run_key": "gpt-6.3-astra__max|short20|D02|r1"
+    },
+    "gpt-6.3-astra__max__D02__r2__S1": {
+      "group_id": "gpt-6.3-astra__max__D02__r2",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "D02",
+      "bucket": "D",
+      "repeat": 2,
+      "sample_label": "样本 1",
+      "arm": "short20",
+      "run_key": "gpt-6.3-astra__max|short20|D02|r2"
+    },
+    "gpt-6.3-astra__max__D02__r2__S2": {
+      "group_id": "gpt-6.3-astra__max__D02__r2",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "D02",
+      "bucket": "D",
+      "repeat": 2,
+      "sample_label": "样本 2",
+      "arm": "none",
+      "run_key": "gpt-6.3-astra__max|none|D02|r2"
+    },
+    "gpt-6.3-astra__max__D03__r1__S1": {
+      "group_id": "gpt-6.3-astra__max__D03__r1",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "D03",
+      "bucket": "D",
+      "repeat": 1,
+      "sample_label": "样本 1",
+      "arm": "none",
+      "run_key": "gpt-6.3-astra__max|none|D03|r1"
+    },
+    "gpt-6.3-astra__max__D03__r1__S2": {
+      "group_id": "gpt-6.3-astra__max__D03__r1",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "D03",
+      "bucket": "D",
+      "repeat": 1,
+      "sample_label": "样本 2",
+      "arm": "short20",
+      "run_key": "gpt-6.3-astra__max|short20|D03|r1"
+    },
+    "gpt-6.3-astra__max__D03__r2__S1": {
+      "group_id": "gpt-6.3-astra__max__D03__r2",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "D03",
+      "bucket": "D",
+      "repeat": 2,
+      "sample_label": "样本 1",
+      "arm": "none",
+      "run_key": "gpt-6.3-astra__max|none|D03|r2"
+    },
+    "gpt-6.3-astra__max__D03__r2__S2": {
+      "group_id": "gpt-6.3-astra__max__D03__r2",
+      "model_label": "gpt-6.3-astra__max",
+      "case_id": "D03",
+      "bucket": "D",
+      "repeat": 2,
+      "sample_label": "样本 2",
+      "arm": "short20",
+      "run_key": "gpt-6.3-astra__max|short20|D03|r2"
+    }
+  }
+}

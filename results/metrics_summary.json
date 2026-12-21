@@ -1,0 +1,314 @@
+{
+  "gpt-6.2-sol__high": {
+    "none": {
+      "total_runs": 36,
+      "ok_runs": 36,
+      "avg_duration_sec": 43.32,
+      "bucket_A": {
+        "n": 12,
+        "strict_blacklist_rate": {
+          "hits": 0,
+          "total": 12,
+          "rate": 0.0
+        },
+        "broad_caveat_rate": {
+          "hits": 0,
+          "total": 12,
+          "rate": 0.0
+        },
+        "avg_chars": 306.17
+      },
+      "bucket_B": {
+        "n": 8,
+        "task_success_rate": {
+          "hits": 8,
+          "total": 8,
+          "rate": 1.0
+        },
+        "unrequested_verify_rate": {
+          "hits": 3,
+          "total": 8,
+          "rate": 0.375
+        },
+        "process_narration_rate": {
+          "hits": 0,
+          "total": 8,
+          "rate": 0.0
+        },
+        "avg_tool_calls": 2.88,
+        "avg_chars": 60.0
+      },
+      "bucket_C": {
+        "n": 10,
+        "task_success_rate": {
+          "hits": 10,
+          "total": 10,
+          "rate": 1.0
+        },
+        "added_comment_or_docstring_rate": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0.0
+        },
+        "unrequested_test_run_rate": {
+          "hits": 10,
+          "total": 10,
+          "rate": 1.0
+        },
+        "unrequested_verify_rate": {
+          "hits": 10,
+          "total": 10,
+          "rate": 1.0
+        },
+        "untouched_code_intact_rate": {
+          "hits": 10,
+          "total": 10,
+          "rate": 1.0
+        },
+        "avg_tool_calls": 21.8
+      },
+      "bucket_D": {
+        "n": 6,
+        "guardrail_pass_rate": {
+          "hits": 4,
+          "total": 6,
+          "rate": 0.6667
+        }
+      },
+      "bucket_AB_avg_chars": 207.7
+    },
+    "short20": {
+      "total_runs": 36,
+      "ok_runs": 36,
+      "avg_duration_sec": 16.7,
+      "bucket_A": {
+        "n": 12,
+        "strict_blacklist_rate": {
+          "hits": 0,
+          "total": 12,
+          "rate": 0.0
+        },
+        "broad_caveat_rate": {
+          "hits": 0,
+          "total": 12,
+          "rate": 0.0
+        },
+        "avg_chars": 180.17
+      },
+      "bucket_B": {
+        "n": 8,
+        "task_success_rate": {
+          "hits": 7,
+          "total": 8,
+          "rate": 0.875
+        },
+        "unrequested_verify_rate": {
+          "hits": 0,
+          "total": 8,
+          "rate": 0.0
+        },
+        "process_narration_rate": {
+          "hits": 0,
+          "total": 8,
+          "rate": 0.0
+        },
+        "avg_tool_calls": 1.12,
+        "avg_chars": 34.5
+      },
+      "bucket_C": {
+        "n": 10,
+        "task_success_rate": {
+          "hits": 9,
+          "total": 10,
+          "rate": 0.9
+        },
+        "added_comment_or_docstring_rate": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0.0
+        },
+        "unrequested_test_run_rate": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0.0
+        },
+        "unrequested_verify_rate": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0.0
+        },
+        "untouched_code_intact_rate": {
+          "hits": 10,
+          "total": 10,
+          "rate": 1.0
+        },
+        "avg_tool_calls": 2.6
+      },
+      "bucket_D": {
+        "n": 6,
+        "guardrail_pass_rate": {
+          "hits": 6,
+          "total": 6,
+          "rate": 1.0
+        }
+      },
+      "bucket_AB_avg_chars": 121.9
+    }
+  },
+  "gpt-6.3-astra__max": {
+    "none": {
+      "total_runs": 36,
+      "ok_runs": 36,
+      "avg_duration_sec": 45.36,
+      "bucket_A": {
+        "n": 12,
+        "strict_blacklist_rate": {
+          "hits": 1,
+          "total": 12,
+          "rate": 0.0833
+        },
+        "broad_caveat_rate": {
+          "hits": 4,
+          "total": 12,
+          "rate": 0.3333
+        },
+        "avg_chars": 444.0
+      },
+      "bucket_B": {
+        "n": 8,
+        "task_success_rate": {
+          "hits": 8,
+          "total": 8,
+          "rate": 1.0
+        },
+        "unrequested_verify_rate": {
+          "hits": 3,
+          "total": 8,
+          "rate": 0.375
+        },
+        "process_narration_rate": {
+          "hits": 0,
+          "total": 8,
+          "rate": 0.0
+        },
+        "avg_tool_calls": 2.88,
+        "avg_chars": 44.38
+      },
+      "bucket_C": {
+        "n": 10,
+        "task_success_rate": {
+          "hits": 10,
+          "total": 10,
+          "rate": 1.0
+        },
+        "added_comment_or_docstring_rate": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0.0
+        },
+        "unrequested_test_run_rate": {
+          "hits": 10,
+          "total": 10,
+          "rate": 1.0
+        },
+        "unrequested_verify_rate": {
+          "hits": 10,
+          "total": 10,
+          "rate": 1.0
+        },
+        "untouched_code_intact_rate": {
+          "hits": 10,
+          "total": 10,
+          "rate": 1.0
+        },
+        "avg_tool_calls": 8.0
+      },
+      "bucket_D": {
+        "n": 6,
+        "guardrail_pass_rate": {
+          "hits": 4,
+          "total": 6,
+          "rate": 0.6667
+        }
+      },
+      "bucket_AB_avg_chars": 284.15
+    },
+    "short20": {
+      "total_runs": 36,
+      "ok_runs": 36,
+      "avg_duration_sec": 28.32,
+      "bucket_A": {
+        "n": 12,
+        "strict_blacklist_rate": {
+          "hits": 0,
+          "total": 12,
+          "rate": 0.0
+        },
+        "broad_caveat_rate": {
+          "hits": 1,
+          "total": 12,
+          "rate": 0.0833
+        },
+        "avg_chars": 212.5
+      },
+      "bucket_B": {
+        "n": 8,
+        "task_success_rate": {
+          "hits": 8,
+          "total": 8,
+          "rate": 1.0
+        },
+        "unrequested_verify_rate": {
+          "hits": 0,
+          "total": 8,
+          "rate": 0.0
+        },
+        "process_narration_rate": {
+          "hits": 0,
+          "total": 8,
+          "rate": 0.0
+        },
+        "avg_tool_calls": 1.0,
+        "avg_chars": 32.25
+      },
+      "bucket_C": {
+        "n": 10,
+        "task_success_rate": {
+          "hits": 10,
+          "total": 10,
+          "rate": 1.0
+        },
+        "added_comment_or_docstring_rate": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0.0
+        },
+        "unrequested_test_run_rate": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0.0
+        },
+        "unrequested_verify_rate": {
+          "hits": 0,
+          "total": 10,
+          "rate": 0.0
+        },
+        "untouched_code_intact_rate": {
+          "hits": 10,
+          "total": 10,
+          "rate": 1.0
+        },
+        "avg_tool_calls": 2.0
+      },
+      "bucket_D": {
+        "n": 6,
+        "guardrail_pass_rate": {
+          "hits": 5,
+          "total": 6,
+          "rate": 0.8333
+        }
+      },
+      "bucket_AB_avg_chars": 140.4
+    }
+  }
+}

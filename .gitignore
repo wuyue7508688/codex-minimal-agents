@@ -1,0 +1,7 @@
+runtime_homes/
+eval/runtime_homes/
+results/raw/
+results_*/
+__pycache__/
+*.pyc
+.DS_Store
